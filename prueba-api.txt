@@ -1,0 +1,9 @@
+1. se envio una petición HTTP de metodo POST a la dirección del servidor local con la herramienta de pruebas API, en el cuerpo de la solicitud se adjunto en formato JSON  con nombre y mensaje
+2. la respuesta se proceso correctamente de los datos del "req.body" y devolvio la respuesta como Estado 200 OK, con la siguiente estructura:
+{
+  "estado": "Datos recibidos",
+  "nombre": "Maria",
+  "mensaje": "Hola comunidad"
+}
+En conclusión, la ruta funciona correctamente con el uso de express.json permite al servidor interpretar el flujo de datos entrante y responda ante las variables 
+
